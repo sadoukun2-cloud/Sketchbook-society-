@@ -1,4 +1,4 @@
-import { PaintbrushVertical } from "lucide-react";
+import { BookOpen } from "lucide-react";
 
 export default function Footer() {
   const footerSections = [
@@ -36,12 +36,12 @@ export default function Footer() {
           <div>
             <div className="flex items-center space-x-2 mb-4">
               <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-                <PaintbrushVertical className="text-primary-foreground text-sm" size={16} />
+                <BookOpen className="text-primary-foreground text-sm" size={16} />
               </div>
-              <span className="text-xl font-bold">ArtVerse</span>
+              <span className="text-xl font-bold">Sketchbook Society</span>
             </div>
             <p className="text-muted-foreground text-sm">
-              Connecting artists and manga enthusiasts worldwide through the power of storytelling.
+              Where ideas take shape. Connecting artists worldwide through the power of creativity.
             </p>
           </div>
 
@@ -82,7 +82,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; 2024 ArtVerse. All rights reserved. Built with passion for the art community.</p>
+          <p>&copy; 2024 Sketchbook Society. All rights reserved. Built with passion for the art community.</p>
         </div>
       </div>
     </footer>
