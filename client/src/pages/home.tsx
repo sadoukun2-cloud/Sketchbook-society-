@@ -48,7 +48,7 @@ export default function Home() {
                 data-testid="button-events"
               >
                 <Calendar className="h-4 w-4" />
-                <span>Events</span>
+                <span>Explore Events</span>
               </Button>
             </div>
           </div>
