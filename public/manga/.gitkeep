@@ -1,0 +1,3 @@
+# This file ensures the manga directory is created in git
+# Manga chapters will be stored in subdirectories like:
+# public/manga/[title]/[chapter]/image1.jpg
