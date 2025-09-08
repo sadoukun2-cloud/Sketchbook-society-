@@ -1,17 +1,22 @@
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { useTheme } from "@/hooks/use-theme";
-import { PaintbrushVertical, Moon, Sun, Menu } from "lucide-react";
+import { BookOpen, Moon, Sun, Menu, User, LogOut } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export default function Header() {
   const [location] = useLocation();
   const { theme, setTheme } = useTheme();
+  
+  // Mock authentication state - in a real app this would come from a auth provider
+  const isLoggedIn = false;
+  const user = null;
 
   const navItems = [
     { href: "/", label: "Home" },
-    { href: "/browse", label: "Browse Manga" },
-    { href: "/community", label: "Community" },
+    { href: "/library", label: "Library" },
+    { href: "/events", label: "Events" },
     { href: "/admin", label: "Admin" },
   ];
 
@@ -22,9 +27,9 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2" data-testid="link-home">
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-              <PaintbrushVertical className="text-primary-foreground text-sm" size={16} />
+              <BookOpen className="text-primary-foreground text-sm" size={16} />
             </div>
-            <span className="text-xl font-bold text-foreground">ArtVerse</span>
+            <span className="text-xl font-bold text-foreground">Sketchbook Society</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -46,7 +51,7 @@ export default function Header() {
             ))}
           </nav>
 
-          {/* Theme Toggle & Mobile Menu */}
+          {/* Theme Toggle & Profile Menu */}
           <div className="flex items-center space-x-4">
             <Button
               variant="ghost"
@@ -61,15 +66,37 @@ export default function Header() {
               )}
             </Button>
 
-            {/* Mobile menu button */}
-            <Button
-              variant="ghost"
-              size="icon"
-              className="md:hidden"
-              data-testid="button-mobile-menu"
-            >
-              <Menu className="h-4 w-4" />
-            </Button>
+            {/* Profile/Login Menu */}
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  data-testid="button-profile-menu"
+                >
+                  <Menu className="h-4 w-4" />
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                {!isLoggedIn ? (
+                  <DropdownMenuItem data-testid="button-login">
+                    <User className="mr-2 h-4 w-4" />
+                    <span>Login</span>
+                  </DropdownMenuItem>
+                ) : (
+                  <>
+                    <DropdownMenuItem data-testid="button-profile">
+                      <User className="mr-2 h-4 w-4" />
+                      <span>Profile</span>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem data-testid="button-logout">
+                      <LogOut className="mr-2 h-4 w-4" />
+                      <span>Logout</span>
+                    </DropdownMenuItem>
+                  </>
+                )}
+              </DropdownMenuContent>
+            </DropdownMenu>
           </div>
         </div>
       </div>
