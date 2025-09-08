@@ -9,6 +9,7 @@ import Footer from "@/components/layout/footer";
 import Home from "@/pages/home";
 import Library from "@/pages/library";
 import Events from "@/pages/events";
+import AboutUs from "@/pages/about-us";
 import MangaReader from "@/pages/manga-reader";
 import Admin from "@/pages/admin";
 import NotFound from "@/pages/not-found";
@@ -19,6 +20,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/library" component={Library} />
       <Route path="/events" component={Events} />
+      <Route path="/about-us" component={AboutUs} />
       <Route path="/manga/:title/:chapter" component={MangaReader} />
       <Route path="/admin" component={Admin} />
       <Route component={NotFound} />
