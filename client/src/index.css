@@ -93,6 +93,6 @@
 
 @layer components {
   .title-blue {
-    @apply bg-gradient-to-t from-primary to-primary/95 bg-clip-text text-transparent;
+    @apply bg-gradient-to-t from-primary to-blue-400 bg-clip-text text-transparent;
   }
 }
