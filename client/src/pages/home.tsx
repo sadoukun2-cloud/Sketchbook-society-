@@ -26,7 +26,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           {/* Hero Content */}
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-t from-primary to-primary/80 bg-clip-text text-transparent">
+            <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-t from-primary to-primary/95 bg-clip-text text-transparent">
               Sketchbook Society
             </h1>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
