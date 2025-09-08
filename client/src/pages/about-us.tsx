@@ -6,6 +6,13 @@ export default function AboutUs() {
       <div className="max-w-4xl mx-auto">
         <Card className="bg-card border border-border">
           <CardHeader>
+            <div className="flex flex-col items-center mb-4">
+              <img 
+                src="/sketchbook-logo.png" 
+                alt="Sketchbook Society Logo" 
+                className="w-32 h-32 object-contain mb-4"
+              />
+            </div>
             <CardTitle className="text-3xl font-bold text-center title-blue">About Us</CardTitle>
           </CardHeader>
           <CardContent className="space-y-6">
