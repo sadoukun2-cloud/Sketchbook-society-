@@ -29,7 +29,7 @@ export default function Header() {
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
               <BookOpen className="text-primary-foreground text-sm" size={16} />
             </div>
-            <span className="text-xl font-bold text-foreground">Sketchbook Society</span>
+            <span className="text-sm font-bold text-foreground">Sketchbook Society</span>
           </Link>
 
           {/* Desktop Navigation */}

@@ -6,7 +6,7 @@ export default function AboutUs() {
       <div className="max-w-4xl mx-auto">
         <Card className="bg-card border border-border">
           <CardHeader>
-            <CardTitle className="text-3xl font-bold text-center">About Us</CardTitle>
+            <CardTitle className="text-3xl font-bold text-center title-blue">About Us</CardTitle>
           </CardHeader>
           <CardContent className="space-y-6">
             <div className="text-lg leading-relaxed text-muted-foreground">

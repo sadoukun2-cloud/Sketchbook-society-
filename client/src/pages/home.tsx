@@ -7,9 +7,9 @@ export default function Home() {
   const [, setLocation] = useLocation();
 
   const stats = [
-    { label: "3,000+ active followers and growing", value: "3K+" },
-    { label: "70+ artists uniting", value: "70+" },
-    { label: "30+ events organized and planning on more", value: "30+" },
+    { label: "Active followers and growing", value: "3,000+" },
+    { label: "Uniting artists", value: "70+" },
+    { label: "Events organized and planning more", value: "30+" },
   ];
 
   const handleStartReading = () => {
@@ -26,7 +26,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           {/* Hero Content */}
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-t from-primary to-primary/80 bg-clip-text text-transparent">
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 title-blue">
               Sketchbook Society
             </h1>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
@@ -48,7 +48,7 @@ export default function Home() {
                 data-testid="button-events"
               >
                 <Calendar className="h-4 w-4" />
-                <span>Events</span>
+                <span>Explore Events</span>
               </Button>
             </div>
           </div>

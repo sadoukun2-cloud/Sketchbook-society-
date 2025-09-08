@@ -15,7 +15,7 @@ export default function Admin() {
   const [files, setFiles] = useState<FileList | null>(null);
   const [uploadProgress, setUploadProgress] = useState(0);
   const [isDragOver, setIsDragOver] = useState(false);
-  
+
   const { toast } = useToast();
   const queryClient = useQueryClient();
 
@@ -23,7 +23,7 @@ export default function Admin() {
     mutationFn: async (data: FormData) => {
       // Simulate progress updates
       const xhr = new XMLHttpRequest();
-      
+
       return new Promise((resolve, reject) => {
         xhr.upload.addEventListener('progress', (e) => {
           if (e.lengthComputable) {
@@ -54,17 +54,17 @@ export default function Admin() {
         title: "Upload Successful",
         description: `Chapter uploaded with ${data.imageCount} images`,
       });
-      
+
       // Reset form
       setTitle("");
       setChapter("");
       setFiles(null);
       setUploadProgress(0);
-      
+
       // Reset file input
       const fileInput = document.getElementById('file-upload') as HTMLInputElement;
       if (fileInput) fileInput.value = '';
-      
+
       // Invalidate manga cache
       queryClient.invalidateQueries({ queryKey: ['/api/manga'] });
     },
@@ -80,7 +80,7 @@ export default function Admin() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
+
     if (!title || !chapter || !files || files.length === 0) {
       toast({
         title: "Missing Information",
@@ -92,7 +92,7 @@ export default function Admin() {
 
     const formData = new FormData();
     formData.append('chapterNumber', chapter);
-    
+
     Array.from(files).forEach((file) => {
       formData.append('images', file);
     });
@@ -106,7 +106,7 @@ export default function Admin() {
       const validFiles = Array.from(selectedFiles).filter(file => {
         const isValidType = file.type.startsWith('image/');
         const isValidSize = file.size <= 10 * 1024 * 1024; // 10MB
-        
+
         if (!isValidType || !isValidSize) {
           toast({
             title: "Invalid File",
@@ -147,7 +147,7 @@ export default function Admin() {
       <div className="max-w-4xl mx-auto">
         <Card className="bg-card border border-border">
           <CardHeader>
-            <CardTitle className="text-2xl font-bold">Admin Panel</CardTitle>
+            <CardTitle className="text-2xl font-bold title-blue">Admin Panel</CardTitle>
           </CardHeader>
           <CardContent className="space-y-6">
             <form onSubmit={handleSubmit} className="space-y-6">

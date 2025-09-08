@@ -77,7 +77,9 @@ export default function Events() {
     <div className="flex-1 py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
-          <h1 className="text-3xl md:text-4xl font-bold mb-4">Community Events</h1>
+          <h1 className="text-4xl md:text-6xl font-bold mb-8 title-blue">
+            Community Events
+          </h1>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Join our exciting events and connect with fellow artists in the Sketchbook Society community.
           </p>
@@ -109,7 +111,7 @@ export default function Events() {
                   <p className="text-muted-foreground text-sm" data-testid={`text-event-description-${event.id}`}>
                     {event.description}
                   </p>
-                  
+
                   <div className="space-y-2 text-sm">
                     <div className="flex items-center space-x-2 text-muted-foreground">
                       <Calendar className="h-4 w-4" />
