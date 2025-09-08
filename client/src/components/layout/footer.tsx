@@ -3,21 +3,21 @@ import { BookOpen } from "lucide-react";
 export default function Footer() {
   const footerSections = [
     {
-      title: "Explore",
+      title: "Quick Links",
       links: [
-        { label: "Browse Manga", href: "#" },
-        { label: "New Releases", href: "#" },
-        { label: "Popular Series", href: "#" },
-        { label: "Genres", href: "#" },
+        { label: "Join Community", href: "https://forms.gle/mXAc3npFNHdzV4189", external: true },
+        { label: "Facebook", href: "https://www.facebook.com/share/17G4j1a6YJ/", external: true },
+        { label: "Instagram", href: "https://www.instagram.com/sketchbook.society.official?igsh=dmM4ZGRjY3ZsNTB5", external: true },
+        { label: "About Us", href: "/about-us", external: false },
       ],
     },
     {
       title: "Community",
       links: [
-        { label: "Forums", href: "#" },
-        { label: "Artist Showcase", href: "#" },
-        { label: "Contests", href: "#" },
-        { label: "Guidelines", href: "#" },
+        { label: "Forums", href: "#", external: false },
+        { label: "Artist Showcase", href: "#", external: false },
+        { label: "Contests", href: "#", external: false },
+        { label: "Guidelines", href: "#", external: false },
       ],
     },
   ];
@@ -41,7 +41,7 @@ export default function Footer() {
               <span className="text-xl font-bold">Sketchbook Society</span>
             </div>
             <p className="text-muted-foreground text-sm">
-              Where ideas take shape. Connecting artists worldwide through the power of creativity.
+              Best community to engage with artists, share your creativity, and find inspiration. Discover unique artworks, connect with like-minded creators, and grow together. Join us today and be part of a thriving artistic journey.
             </p>
           </div>
 
@@ -54,6 +54,8 @@ export default function Footer() {
                     <a
                       href={link.href}
                       className="hover:text-foreground transition-colors"
+                      target={link.external ? "_blank" : "_self"}
+                      rel={link.external ? "noopener noreferrer" : ""}
                       data-testid={`link-${link.label.toLowerCase().replace(" ", "-")}`}
                     >
                       {link.label}
