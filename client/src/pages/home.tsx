@@ -7,9 +7,9 @@ export default function Home() {
   const [, setLocation] = useLocation();
 
   const stats = [
-    { label: "3,000+ active followers and growing", value: "3K+" },
-    { label: "70+ artists uniting", value: "70+" },
-    { label: "30+ events organized and planning on more", value: "30+" },
+    { label: "Active followers and growing", value: "3,000+" },
+    { label: "Uniting artists", value: "70+" },
+    { label: "Events organized and planning more", value: "30+" },
   ];
 
   const handleStartReading = () => {
