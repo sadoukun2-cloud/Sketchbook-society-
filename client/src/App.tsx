@@ -7,6 +7,8 @@ import { ThemeProvider } from "@/hooks/use-theme";
 import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
 import Home from "@/pages/home";
+import Library from "@/pages/library";
+import Events from "@/pages/events";
 import MangaReader from "@/pages/manga-reader";
 import Admin from "@/pages/admin";
 import NotFound from "@/pages/not-found";
@@ -15,6 +17,8 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/library" component={Library} />
+      <Route path="/events" component={Events} />
       <Route path="/manga/:title/:chapter" component={MangaReader} />
       <Route path="/admin" component={Admin} />
       <Route component={NotFound} />
