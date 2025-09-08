@@ -90,3 +90,9 @@
     @apply font-sans antialiased bg-background text-foreground;
   }
 }
+
+@layer components {
+  .title-blue {
+    @apply bg-gradient-to-t from-primary to-primary/95 bg-clip-text text-transparent;
+  }
+}

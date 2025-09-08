@@ -7,7 +7,7 @@ import type { Manga } from "@shared/schema";
 
 export default function Library() {
   const [, setLocation] = useLocation();
-  
+
   const { data: mangaList, isLoading } = useQuery<Manga[]>({
     queryKey: ['/api/manga'],
   });
@@ -20,7 +20,9 @@ export default function Library() {
     <div className="flex-1 py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
-          <h1 className="text-3xl md:text-4xl font-bold mb-4">Manga Library</h1>
+          <h1 className="text-4xl md:text-6xl font-bold mb-8 title-blue">
+          Manga Library
+        </h1>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Discover and read amazing manga created by our talented community of artists.
           </p>
